@@ -1,0 +1,14 @@
+{
+  "name": "مانشستراوي",
+  "short_name": "مانشستراوي",
+  "description": "تطبيق غير رسمي لمتابعة مانشستر يونايتد",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f0f10",
+  "theme_color": "#0f0f10",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
