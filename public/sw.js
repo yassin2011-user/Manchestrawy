@@ -1,5 +1,5 @@
-const CACHE = 'manchestrawy-v1';
-const SHELL = ['/', '/styles.css', '/app.js', '/icon.svg', '/manifest.webmanifest'];
+const CACHE = 'manchestrawy-v2';
+const SHELL = ['/', '/styles.css', '/app.js', '/icon.svg', '/icon-192.png', '/manifest.webmanifest'];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));

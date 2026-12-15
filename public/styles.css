@@ -147,6 +147,7 @@ td.pts { font-weight: 800; color: var(--gold); }
 
 /* ---------- حول ---------- */
 .intro { font-size: 15px; line-height: 1.8; }
+.about-logo { display: block; width: 240px; max-width: 70%; height: auto; margin: 4px auto 14px; }
 .honors { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
 .honor { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 12px 6px; text-align: center; }
 .honor b { display: block; font-size: 28px; font-weight: 800; color: var(--gold); line-height: 1.1; }

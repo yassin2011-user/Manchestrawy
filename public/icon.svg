@@ -1,6 +1,110 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <rect width="512" height="512" rx="112" fill="#0f0f10"/>
-  <circle cx="256" cy="256" r="186" fill="#da291c"/>
-  <circle cx="256" cy="256" r="186" fill="none" stroke="#fbe122" stroke-width="14"/>
-  <text x="256" y="330" text-anchor="middle" font-family="Cairo, Tahoma, Arial, sans-serif" font-size="230" font-weight="800" fill="#ffffff">م</text>
+  <defs>
+    <radialGradient id="f" cx="50%" cy="38%" r="70%"><stop offset="0" stop-color="#f03a2c"/><stop offset="1" stop-color="#8f1710"/></radialGradient>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe94d"/><stop offset="1" stop-color="#e3b800"/></linearGradient>
+    <clipPath id="c"><circle cx="256" cy="256" r="222"/></clipPath>
+  </defs>
+  <circle cx="256" cy="256" r="250" fill="#111"/>
+  <circle cx="256" cy="256" r="244" fill="url(#g)"/>
+  <circle cx="256" cy="256" r="228" fill="#111"/>
+  <circle cx="256" cy="256" r="222" fill="url(#f)"/>
+  <g clip-path="url(#c)" fill="none" stroke="#ffffff" stroke-opacity=".16" stroke-width="3">
+    <circle cx="256" cy="246" r="150"/>
+    <line x1="0" y1="246" x2="512" y2="246"/>
+    <rect x="156" y="360" width="200" height="140"/>
+    <rect x="206" y="430" width="100" height="70"/>
+    <rect x="156" y="-8" width="200" height="140"/>
+  </g>
+  <g>
+    <line x1="256.0" y1="146.0" x2="256.0" y2="130.0" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>
+    <line x1="266.9" y1="142.6" x2="267.9" y2="132.6" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+    <line x1="277.6" y1="144.3" x2="279.7" y2="134.5" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+    <line x1="288.1" y1="147.1" x2="291.2" y2="137.6" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+    <line x1="298.3" y1="151.0" x2="302.4" y2="141.9" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+    <line x1="306.0" y1="159.4" x2="314.0" y2="145.5" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>
+    <line x1="317.1" y1="161.9" x2="323.0" y2="153.8" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+    <line x1="325.6" y1="168.7" x2="332.3" y2="161.3" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+    <line x1="333.3" y1="176.4" x2="340.7" y2="169.7" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+    <line x1="340.1" y1="184.9" x2="348.2" y2="179.0" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+    <line x1="342.6" y1="196.0" x2="356.5" y2="188.0" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>
+    <line x1="351.0" y1="203.7" x2="360.1" y2="199.6" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+    <line x1="354.9" y1="213.9" x2="364.4" y2="210.8" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+    <line x1="357.7" y1="224.4" x2="367.5" y2="222.3" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+    <line x1="359.4" y1="235.1" x2="369.4" y2="234.1" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+    <line x1="356.0" y1="246.0" x2="372.0" y2="246.0" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>
+    <line x1="359.4" y1="256.9" x2="369.4" y2="257.9" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+    <line x1="357.7" y1="267.6" x2="367.5" y2="269.7" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+    <line x1="354.9" y1="278.1" x2="364.4" y2="281.2" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+    <line x1="351.0" y1="288.3" x2="360.1" y2="292.4" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+    <line x1="342.6" y1="296.0" x2="356.5" y2="304.0" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>
+    <line x1="340.1" y1="307.1" x2="348.2" y2="313.0" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+    <line x1="333.3" y1="315.6" x2="340.7" y2="322.3" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+    <line x1="325.6" y1="323.3" x2="332.3" y2="330.7" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+    <line x1="317.1" y1="330.1" x2="323.0" y2="338.2" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+    <line x1="306.0" y1="332.6" x2="314.0" y2="346.5" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>
+    <line x1="298.3" y1="341.0" x2="302.4" y2="350.1" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+    <line x1="288.1" y1="344.9" x2="291.2" y2="354.4" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+    <line x1="277.6" y1="347.7" x2="279.7" y2="357.5" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+    <line x1="266.9" y1="349.4" x2="267.9" y2="359.4" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+    <line x1="256.0" y1="346.0" x2="256.0" y2="362.0" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>
+    <line x1="245.1" y1="349.4" x2="244.1" y2="359.4" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+    <line x1="234.4" y1="347.7" x2="232.3" y2="357.5" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+    <line x1="223.9" y1="344.9" x2="220.8" y2="354.4" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+    <line x1="213.7" y1="341.0" x2="209.6" y2="350.1" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+    <line x1="206.0" y1="332.6" x2="198.0" y2="346.5" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>
+    <line x1="194.9" y1="330.1" x2="189.0" y2="338.2" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+    <line x1="186.4" y1="323.3" x2="179.7" y2="330.7" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+    <line x1="178.7" y1="315.6" x2="171.3" y2="322.3" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+    <line x1="171.9" y1="307.1" x2="163.8" y2="313.0" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+    <line x1="169.4" y1="296.0" x2="155.5" y2="304.0" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>
+    <line x1="161.0" y1="288.3" x2="151.9" y2="292.4" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+    <line x1="157.1" y1="278.1" x2="147.6" y2="281.2" stroke="#fbe122" stroke-width="3" stroke-linecap="round"/>
+    <line x1="154.3" y1="267.6" x2="144.5" y2="269.7" stroke="#fbe122" stroke-width="3" stroke-linecap="round"/>
+    <line x1="152.6" y1="256.9" x2="142.6" y2="257.9" stroke="#fbe122" stroke-width="3" stroke-linecap="round"/>
+    <line x1="156.0" y1="246.0" x2="140.0" y2="246.0" stroke="#fbe122" stroke-width="5" stroke-linecap="round"/>
+    <line x1="152.6" y1="235.1" x2="142.6" y2="234.1" stroke="#fbe122" stroke-width="3" stroke-linecap="round"/>
+    <line x1="154.3" y1="224.4" x2="144.5" y2="222.3" stroke="#fbe122" stroke-width="3" stroke-linecap="round"/>
+    <line x1="157.1" y1="213.9" x2="147.6" y2="210.8" stroke="#fbe122" stroke-width="3" stroke-linecap="round"/>
+    <line x1="161.0" y1="203.7" x2="151.9" y2="199.6" stroke="#fbe122" stroke-width="3" stroke-linecap="round"/>
+    <line x1="169.4" y1="196.0" x2="155.5" y2="188.0" stroke="#fbe122" stroke-width="5" stroke-linecap="round"/>
+    <line x1="171.9" y1="184.9" x2="163.8" y2="179.0" stroke="#fbe122" stroke-width="3" stroke-linecap="round"/>
+    <line x1="178.7" y1="176.4" x2="171.3" y2="169.7" stroke="#fbe122" stroke-width="3" stroke-linecap="round"/>
+    <line x1="186.4" y1="168.7" x2="179.7" y2="161.3" stroke="#fbe122" stroke-width="3" stroke-linecap="round"/>
+    <line x1="194.9" y1="161.9" x2="189.0" y2="153.8" stroke="#fbe122" stroke-width="3" stroke-linecap="round"/>
+    <line x1="206.0" y1="159.4" x2="198.0" y2="145.5" stroke="#fbe122" stroke-width="5" stroke-linecap="round"/>
+    <line x1="213.7" y1="151.0" x2="209.6" y2="141.9" stroke="#fbe122" stroke-width="3" stroke-linecap="round"/>
+    <line x1="223.9" y1="147.1" x2="220.8" y2="137.6" stroke="#fbe122" stroke-width="3" stroke-linecap="round"/>
+    <line x1="234.4" y1="144.3" x2="232.3" y2="134.5" stroke="#fbe122" stroke-width="3" stroke-linecap="round"/>
+    <line x1="245.1" y1="142.6" x2="244.1" y2="132.6" stroke="#fbe122" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <circle cx="256" cy="246" r="78" fill="#111"/>
+  <circle cx="256" cy="246" r="74" fill="#fff"/>
+  <polygon points="256.0,219.0 281.7,237.7 271.9,267.8 240.1,267.8 230.3,237.7" fill="#111"/>
+  <g stroke="#111" stroke-width="5" stroke-linecap="round"><line x1="256.0" y1="219.0" x2="256.0" y2="172.0"/><line x1="281.7" y1="237.7" x2="326.4" y2="223.1"/><line x1="271.9" y1="267.8" x2="299.5" y2="305.9"/><line x1="240.1" y1="267.8" x2="212.5" y2="305.9"/><line x1="230.3" y1="237.7" x2="185.6" y2="223.1"/></g>
+  <circle cx="293.6" cy="194.2" r="9" fill="#111"/><circle cx="316.9" cy="265.8" r="9" fill="#111"/><circle cx="256.0" cy="310.0" r="9" fill="#111"/><circle cx="195.1" cy="265.8" r="9" fill="#111"/><circle cx="218.4" cy="194.2" r="9" fill="#111"/>
+  <g fill="url(#g)" stroke="#111" stroke-width="4">
+    <circle cx="116" cy="116" r="34"/><circle cx="396" cy="116" r="34"/>
+    <circle cx="116" cy="376" r="34"/><circle cx="396" cy="376" r="34"/>
+  </g>
+  <g fill="none" stroke="#111" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <!-- calendar -->
+    <rect x="101" y="107" width="30" height="26" rx="4"/><line x1="101" y1="116" x2="131" y2="116"/><line x1="109" y1="102" x2="109" y2="110"/><line x1="123" y1="102" x2="123" y2="110"/>
+    <!-- news -->
+    <rect x="382" y="104" width="28" height="30" rx="3"/><line x1="388" y1="113" x2="404" y2="113"/><line x1="388" y1="120" x2="404" y2="120"/><line x1="388" y1="127" x2="398" y2="127"/>
+    <!-- table -->
+    <line x1="102" y1="392" x2="102" y2="380"/><line x1="116" y1="392" x2="116" y2="362"/><line x1="130" y1="392" x2="130" y2="370"/>
+  </g>
+  <!-- trophy -->
+  <g fill="#111">
+    <path d="M384 358 h24 v10 a12 12 0 0 1 -24 0z"/>
+    <rect x="394" y="378" width="4" height="8"/><rect x="388" y="386" width="16" height="5" rx="1"/>
+  </g>
+  <g fill="none" stroke="#111" stroke-width="4"><path d="M384 362 h-6 a6 8 0 0 0 8 12"/><path d="M408 362 h6 a6 8 0 0 1 -8 12"/></g>
+  <!-- star row -->
+  <g fill="#fbe122">
+    <polygon points="256,418 261,431 275,431 264,439 268,452 256,444 244,452 248,439 237,431 251,431" />
+  </g>
+  <g fill="#fbe122" opacity=".85">
+    <circle cx="214" cy="438" r="5"/><circle cx="298" cy="438" r="5"/><circle cx="182" cy="418" r="4"/><circle cx="330" cy="418" r="4"/>
+  </g>
 </svg>

@@ -270,6 +270,7 @@ async function renderAbout() {
   try {
     const a = await api('about');
     root.innerHTML = `
+      <img class="about-logo" src="/logo.png" alt="مانشستراوي" width="260" height="260">
       <div class="card intro">${esc(a.intro)}</div>
       <div class="sec-title">البطولات</div>
       <div class="honors">${a.honors.map((h) => `<div class="honor"><b>${num(h.value)}</b><span>${esc(h.label)}</span></div>`).join('')}</div>
