@@ -36,6 +36,7 @@ a { color: inherit; text-decoration: none; }
 .brand small { color: var(--mute); font-size: 11px; }
 .top-actions { display: flex; align-items: center; gap: 8px; }
 .icon-btn { width: 38px; height: 38px; border-radius: 12px; background: var(--card); display: grid; place-items: center; }
+.icon-btn.on { background: var(--red); color: #fff; }
 .icon-btn.spin svg { animation: spin .8s linear infinite; }
 @keyframes spin { to { transform: rotate(-360deg); } }
 .ghost { padding: 6px 14px; border-radius: 999px; border: 1px solid var(--gold); color: var(--gold); font-size: 13px; font-weight: 600; }

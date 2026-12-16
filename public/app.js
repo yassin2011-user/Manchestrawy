@@ -150,7 +150,7 @@ async function loadMatches() {
 // ---------- الأخبار ----------
 const CATS = { all: 'الكل', transfers: 'انتقالات', injuries: 'إصابات', matches: 'المباريات', general: 'أخبار عامة' };
 const CAT_LABEL = { transfers: 'انتقالات', injuries: 'إصابات', matches: 'مباريات', general: 'عام' };
-const LANGS = { all: 'الكل', ar: 'عربي', en: 'English' };
+const LANGS = { ar: 'عربي', en: 'English', all: 'الكل' };
 
 function dayLabel(iso) {
   const d = new Date(iso), now = new Date();
@@ -340,6 +340,61 @@ $('#installBtn').onclick = async () => {
 };
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('/sw.js').catch(() => {});
 
+// ---------- الإشعارات ----------
+const bell = $('#bellBtn');
+const b64ToBytes = (s) => {
+  const p = '='.repeat((4 - (s.length % 4)) % 4);
+  const raw = atob((s + p).replace(/-/g, '+').replace(/_/g, '/'));
+  return Uint8Array.from(raw, (c) => c.charCodeAt(0));
+};
+async function pushReg() { return navigator.serviceWorker.ready; }
+
+async function refreshBell() {
+  if (!('serviceWorker' in navigator) || !('PushManager' in window) || !('Notification' in window)) {
+    // مثلًا آيفون من غير تثبيت التطبيق: الجرس يفضل ظاهر ويشرح
+    bell.hidden = false;
+    bell.onclick = () => banner('الإشعارات مش مدعومة في المتصفح ده. ثبّت التطبيق على الشاشة الرئيسية وافتحه منها.', true);
+    return;
+  }
+  try {
+    const r = await fetch('/api/push-key');
+    if (!r.ok) return; // الإشعارات غير مفعّلة على السيرفر
+    state.pushKey = (await r.json()).key;
+  } catch { return; }
+  bell.hidden = false;
+  const sub = await (await pushReg()).pushManager.getSubscription();
+  bell.classList.toggle('on', !!sub && Notification.permission === 'granted');
+  bell.onclick = toggleBell;
+}
+
+async function toggleBell() {
+  try {
+    const reg = await pushReg();
+    const existing = await reg.pushManager.getSubscription();
+    if (existing) {
+      await fetch('/api/unsubscribe', { method: 'POST', body: JSON.stringify({ endpoint: existing.endpoint }) });
+      await existing.unsubscribe();
+      bell.classList.remove('on');
+      banner('تم إيقاف الإشعارات.');
+      return;
+    }
+    const perm = await Notification.requestPermission();
+    if (perm !== 'granted') { banner('لازم تسمح بالإشعارات من إعدادات المتصفح عشان تشتغل.', true); return; }
+    const sub = await reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: b64ToBytes(state.pushKey) });
+    const r = await fetch('/api/subscribe', { method: 'POST', body: JSON.stringify(sub.toJSON()) });
+    if (!r.ok) {
+      await sub.unsubscribe();
+      const j = await r.json().catch(() => ({}));
+      throw new Error(j.error || 'تعذّر تفعيل الإشعارات');
+    }
+    bell.classList.add('on');
+    banner('تم تفعيل الإشعارات ✅ هيوصلك إشعار ترحيب حالًا.');
+    setTimeout(() => banner(''), 5000);
+  } catch (e) {
+    banner(e.message || 'تعذّر تفعيل الإشعارات', true);
+  }
+}
+
 // ---------- البداية ----------
 (async () => {
   try {
@@ -349,4 +404,5 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('/sw.js').cat
   let tab = 'matches';
   try { tab = localStorage.getItem('tab') || 'matches'; } catch {}
   go(['matches', 'news', 'standings', 'about'].includes(tab) ? tab : 'matches');
+  refreshBell();
 })();
