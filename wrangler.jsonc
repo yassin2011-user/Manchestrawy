@@ -5,5 +5,14 @@
   "assets": {
     "directory": "./public",
     "binding": "ASSETS"
+  },
+  "durable_objects": {
+    "bindings": [{ "name": "HUB", "class_name": "Hub" }]
+  },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Hub"] }],
+  "triggers": { "crons": ["* * * * *"] },
+  "vars": {
+    "VAPID_PUBLIC_KEY": "BEcs6yaC3WhG8xcnrNO2TNiUknCu31E55vN_FXdOA0dnZoc-N6m4NK6hgv3Bju93PlaOnFoFw5aJyavvZg3fWQo",
+    "VAPID_SUBJECT": "https://github.com/yassin2011-user/Manchestrawy"
   }
 }
