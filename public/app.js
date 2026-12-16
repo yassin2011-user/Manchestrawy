@@ -2,7 +2,7 @@ const TEAM = 66;
 const $ = (s, r = document) => r.querySelector(s);
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
-const state = { tab: 'matches', mview: 'upcoming', stand: 'PL', newsLang: 'all', newsCat: 'all', cfg: {}, matches: null, news: null };
+const state = { tab: 'matches', mview: 'upcoming', stand: 'PL', newsLang: 'ar', newsCat: 'all', cfg: {}, matches: null, news: null };
 const LIVE = ['IN_PLAY', 'PAUSED', 'LIVE'];
 
 const fDay = new Intl.DateTimeFormat('ar-EG-u-nu-latn', { weekday: 'long', day: 'numeric', month: 'long' });
